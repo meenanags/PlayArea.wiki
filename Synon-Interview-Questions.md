@@ -1,14 +1,14 @@
-1.       What is or How to Relative record position on PRTF
+1.      What is or how to Relative record position on PRTF
           
           
-2.       Difference between Static and Dynamic SQL
-3.       How to select fields from more tham one table?
-4.       What are the Context in PRTFIL
-5.       Can we use PRTOBJ inside another PRTOBJ
-6.       What are the Access Path you can create PRTF?
-7.       What is View and What is the use of the View
-8.       What is Group by and Order By in SQL
-9.       How to Join file
+2.      Difference between Static and Dynamic SQL
+3.      How to select fields from more tham one table?
+4.      What are the Context in PRTFIL
+5.      Can we use PRTOBJ inside another PRTOBJ
+6.      What are the Access Path you can create PRTF?
+7.      What is View and What is the use of the View
+8.      What is Group by and Order By in SQL
+9.      How to Join file
 10.     What is OUTER JOIN
 11.     What is the RIGHT side of the file has no records in left outer join
 12.     What is Cursor in SQL and Why we are using it
