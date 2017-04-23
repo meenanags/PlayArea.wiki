@@ -51,7 +51,7 @@ Programs access queues only through the external services of the queue manager. 
 
 ### Create Message Queue (CRTMSGQ)
 
-[CRTMSGQ] (<https://www.ibm.com/support/knowledgecenter/en/ssw_i5_54/cl/crtmsgq.htm>)
+[CRTMSGQ](https://www.ibm.com/support/knowledgecenter/en/ssw_i5_54/cl/crtmsgq.htm)
 
 ### CHGMSGQ
 ### CLRMSGQ
