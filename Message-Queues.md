@@ -15,11 +15,9 @@ MQI - Message Queuing Interface
 
 
 The key advantages of MQSeries over AS/400 data queuing are:
-• MQSeries message queues are secure. Persistent messages survive a
-system restart.
-• MQSeries enables application programs running on different platforms
-to communicate with each other using the Message Queuing Interface
-(MQI) which is consistent over all platforms.
+
+* MQSeries message queues are secure. Persistent messages survive a system restart.
+* MQSeries enables application programs running on different platforms to communicate with each other using the Message Queuing Interface (MQI) which is consistent over all platforms.
 
 
 Message Queue is used to send and receive data. It is like messenger.
